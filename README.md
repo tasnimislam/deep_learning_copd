@@ -1,5 +1,5 @@
 
-# Deep Learning-Based COPD Classification and Estimation
+# Deep Learning Framework for COPD Assessment using PCG Signals
 
 This repository provides supplementary materials for the proposed 
 deep learning framework for COPD classification and estimation of 
